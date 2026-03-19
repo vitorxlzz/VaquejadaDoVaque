@@ -60,9 +60,8 @@
 
   .vaque-personagem {
     width: 280px;
-    left: 50%;
+    left: 10%;
     bottom: -175px;
-    transform: translateX(-50%);
     z-index: 2;
   }
 
